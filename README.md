@@ -1,3 +1,11 @@
+## Minecraft 26.4 — 1.0.1+26.4
+
+Updates reloadable picture textures, editor rendering and block entity synchronization.
+
+Requires Java 25, Fabric Loader 0.20.1+, and Fabric API 0.169.3+26.4 for Minecraft 26.4.
+
+[Download the 26.4 JAR](releases/cardboardstands-1.0.1+26.4.jar?raw=true).
+
 # Cardboard Stands 1.0.0
 
 Minecraft Java 26.3 · Java 25 · Fabric Loader 0.19.5+ · Fabric API 0.163.0+ for 26.3.

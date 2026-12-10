@@ -14,7 +14,7 @@ import java.util.concurrent.CompletableFuture;
 import javax.imageio.ImageIO;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.renderer.texture.DynamicTexture;
+
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.Identifier;
 import org.slf4j.LoggerFactory;
@@ -141,7 +141,7 @@ final class StandTextures {
             bytes -= old.bytes();
             iterator.remove();
         }
-        manager.register(name, new DynamicTexture(() -> "Cardboard stand " + id, image));
+        manager.registerProvider(name, new PictureTextureProvider(image));
         TEXTURES.put(id, texture);
         bytes += texture.bytes();
     }

@@ -11,7 +11,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
@@ -33,7 +33,7 @@ public final class CardboardStands implements ModInitializer {
     public void onInitialize() {
         var blockKey = ResourceKey.create(Registries.BLOCK, id("stand"));
         STAND = Registry.register(BuiltInRegistries.BLOCK, blockKey, new StandBlock(
-                BlockBehaviour.Properties.of().setId(blockKey).strength(0.4F).sound(SoundType.WOOD)
+                BlockBehaviour.Properties.of().setId(blockKey).strength(0.4F).sound(BlockSoundSets.WOOD)
                         .noOcclusion().dynamicShape().ignitedByLava()));
         var itemKey = ResourceKey.create(Registries.ITEM, id("stand"));
         Item item = Registry.register(BuiltInRegistries.ITEM, itemKey,

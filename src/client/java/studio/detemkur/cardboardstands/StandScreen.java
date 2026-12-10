@@ -58,7 +58,9 @@ final class StandScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
+        int mouseX=graphics.mouseX(), mouseY=graphics.mouseY();
+        float partialTick=graphics.partialTicks();
         int x = width / 2;
         int y = height / 2 - 13;
         graphics.fill(x - 130, y - 104, x + 130, y + 134, 0xff2a231e);
@@ -91,7 +93,7 @@ final class StandScreen extends Screen {
         load.active = !StandClient.busy();
         clear.active = load.active && !picture.isEmpty();
         applyAngle.active = lastAngle >= 0 && ClientPlayNetworking.canSend(StandPackets.Angle.TYPE);
-        super.extractRenderState(graphics, mouseX, mouseY, partialTick);
+        super.extractRenderState(graphics);
     }
 
     @Override

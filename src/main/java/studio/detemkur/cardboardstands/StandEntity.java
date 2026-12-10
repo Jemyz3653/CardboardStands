@@ -86,7 +86,7 @@ public final class StandEntity extends BlockEntity {
     }
 
     @Override
-    public CompoundTag getUpdateTag(HolderLookup.Provider registries) {
+    public CompoundTag getUpdateTag(net.minecraft.core.HolderGetter.Provider registries) {
         var tag = new CompoundTag();
         tag.putString("picture", picture);
         if (angleOffset != 0) tag.putInt("angle_offset", angleOffset);
